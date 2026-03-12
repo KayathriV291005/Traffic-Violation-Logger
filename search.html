@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<form method="POST">
+    <input class="form-control mb-2" name="vehicle_number" placeholder="Enter Vehicle Number" required>
+    <button class="btn btn-primary">Search</button>
+</form>
+
+{% for v in violations %}
+<div class="card mt-3 p-3">
+    <p><b>Vehicle:</b> {{ v.vehicle_number }}</p>
+    <p><b>Violation:</b> {{ v.violation_type }}</p>
+    <p><b>Status:</b> {{ v.status }}</p>
+</div>
+{% endfor %}
+
+{% endblock %}

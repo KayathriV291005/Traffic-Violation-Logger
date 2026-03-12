@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card p-4">
+    <h4>Violation Details</h4>
+    <p><b>Vehicle:</b> {{ violation.vehicle_number }}</p>
+    <p><b>Violation:</b> {{ violation.violation_type }}</p>
+    <p><b>Location:</b> {{ violation.location }}</p>
+    <p><b>Date:</b> {{ violation.date }}</p>
+    <p><b>Fine:</b> ₹{{ violation.fine_amount }}</p>
+    <p><b>Status:</b> {{ violation.status }}</p>
+</div>
+
+{% endblock %}
